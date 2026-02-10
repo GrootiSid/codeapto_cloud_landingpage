@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeApto Cloud | Bharat's Intelligent Enterprise OS</title>
+  <link rel="icon" type="image/png" href="/integrations/Logo_Black.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --surface: #ffffff;
+      --surface-deep: #f8f9fa;
+      --foreground: #09090b;
+      --accent: #006fee;
+      --border: rgba(0, 0, 0, 0.08);
+      --border-white: rgba(255, 255, 255, 0.1);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--surface);
+      color: var(--foreground);
+      overflow-x: hidden;
+    }
+
+    .enterprise-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .enterprise-card:hover {
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.08);
+      transform: translateY(-4px);
+      border-color: rgba(0, 111, 238, 0.2);
+    }
+
+    .glass-dark {
+      background: rgba(9, 9, 11, 0.85);
+      backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border-white);
+    }
+
+    .text-hero {
+      background: linear-gradient(135deg, #09090b 0%, #71717a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glow-button {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .glow-button::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.6s ease;
+    }
+
+    .glow-button:hover::after {
+      transform: translateX(100%);
+    }
+
+    ::selection {
+      background: #006fee;
+      color: white;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #d1d1d1;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #a1a1a1;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .bento-grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(12, 1fr);
+    }
+
+    @media (max-width: 768px) {
+
+      /* Mobile Typography & Layout Overrides */
+      .text-hero {
+        /* Ensure readable hero text on small screens */
+        font-size: 3.5rem !important;
+        line-height: 1.1;
+      }
+
+      .bento-grid {
+        /* Stack grid items on mobile */
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      /* Adjust container padding */
+      .max-w-\[1440px\] {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
